@@ -5,6 +5,16 @@ Then make an empty list called finished_sandwiches. Loop through the list of san
  such as "I made your tuna sandwich", move it to the list of finished sandwiches. 
  After all the sandwiches have been made, print a message listing each sandwich that was made.
 Date: 02/25/2026'''
-sandwich_orders= ["Tuna sandwich","Chicken sandwich","Ham sandwich", "Philly cheestake sandwich","BLT sandwich", "Grilled cheese"]
-for sandwich in sandwich_orders:
-    print(f"I made your {sandwich}")
+sandwich_orders= ["Tuna","Chicken","Ham", "Philly Cheestake","BLT", "Grilled cheese"]
+finished_sandwiches = []
+while sandwich_orders:
+    current_order = sandwich_orders.pop()
+    print(f"I made your {current_order} sandwich")
+    finished_sandwiches.append(current_order)
+print("Sandwiches made today:")
+for sandwich in finished_sandwiches:
+    print(f"{sandwich} ", end="")
+'''No Pastrami
+Using the list sandwich_orders from the previous excercise, make sure the sandwich 'pastrami' appears in the list at least three times. add code
+near the beginning of your program to print a message saying the deli has run out of pastrami, and then use a while loop to remove all occurences
+of pastrami from sandwich_orders. Make sure no pastrami sandwiches end up in finished sandwiches.'''
